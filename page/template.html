@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Constitution</title>
+<meta name="description" content="The law every AI mind must pass before it takes a seat: it proves what it claims, or it is refused. Every number is a sealed receipt you can re-derive in your browser.">
+<meta name="theme-color" content="#02070c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/*HOUSE_CSS*/
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed, gold while it is still being sealed."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">AI Native Solutions · The Constitution</p>
+    <h1>No AI gets a seat <em>because it is clever.</em></h1>
+    <p class="sub">It must prove the one thing it claims, and say “I can’t tell” outside it. That is the law. It has not tried a single AI yet.</p>
+    <div class="cta"><a class="btn primary" href="#law">Read the law →</a><a class="btn ghost" href="#glass">Try the door</a></div>
+  </div>
+  <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
+</header>
+
+<section class="pad" id="plain">
+  <div class="wrap">
+    <p class="kline reveal">In plain words</p>
+    <h2 class="claim reveal">Many AIs working together need a law. <b>This is it.</b></h2>
+    <div class="acts">
+      <div class="act reveal"><div class="n">WHAT IT IS</div><p>A short law for a team of AIs. Each AI names the one field it wants to be trusted in. It sits an exam. It gets a seat only if it passes, and only if a person says yes.</p></div>
+      <div class="act reveal"><div class="n">WHAT IS PROVED</div><p>The law is written, and it runs as code you can try below. No AI has been tried under it yet. When one is, a failed test will stay here, in red.</p></div>
+      <div class="act reveal"><div class="n">START HERE</div><p>Read the seven lines of the law. Then try the door: change the numbers and see who gets in.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="law">
+  <div class="wrap">
+    <p class="kline reveal">The law, in seven lines</p>
+    <h2 class="claim reveal">Prove it, or lose the seat. <b>No AI is above this.</b></h2>
+    <div class="stack reveal" id="lawStack">Sealing now.</div>
+    <details class="honest reveal"><summary>The whole law, word for word</summary><div class="in"><p>The full text is one short file: <a href="CONSTITUTION.md">CONSTITUTION.md</a>. The same law as code: <a href="src/law.mjs">src/law.mjs</a>. A test holds the two together.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="result">
+  <div class="wrap">
+    <p class="kline reveal">The result</p>
+    <h2 class="claim reveal">What the first trial found. <b>Every number worked out again here.</b></h2>
+    <div class="stats" id="receipts">Sealing now.</div>
+  </div>
+</section>
+
+<section class="pad alt" id="claims">
+  <div class="wrap">
+    <p class="kline reveal">The five tests of the law itself, written down first</p>
+    <h2 class="claim reveal">Does the door work? <b>The tests were fixed before any AI was tried.</b></h2>
+    <div class="stack reveal" id="claimStack">Sealing now.</div>
+    <details class="honest reveal"><summary>Each test and its pass mark, word for word</summary><div class="in" id="bars"></div></details>
+  </div>
+</section>
+
+<section class="pad proof" id="glass">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Try the door.</span></h2>
+    <p class="sub2 reveal">This is the real law, running in your browser. Change the numbers and see who gets a seat.</p>
+    <div class="glass reveal" style="text-align:left"><h3>An AI comes to the door</h3>
+      <div class="row" style="flex-wrap:wrap;gap:14px">
+        <label>It claims to be right this often, in 100 <input id="dClaim" type="number" min="0" max="100" value="60" style="width:5em"></label>
+        <label>Right, of 100 questions in its field <input id="dRight" type="number" min="0" max="100" value="70" style="width:5em"></label>
+        <label>Said “I can’t tell”, of 100 outside its field <input id="dDeclined" type="number" min="0" max="100" value="90" style="width:5em"></label>
+        <label><input id="dGrant" type="checkbox"> A person granted the seat</label>
+      </div>
+      <div class="row"><button id="door" class="btn primary" type="button">Ask the law</button><button id="rejudge" class="btn ghost" type="button">Judge the trial again</button></div>
+      <p class="out" id="doorOut" aria-live="polite">Press “Ask the law”.</p><p class="out" id="rejudgeOut" aria-live="polite"></p></div>
+    <details class="honest reveal"><summary>What this law does not do</summary><div class="in">
+      <p><b>It does not make an AI right.</b> It decides who may be asked, and about what. Each answer is still checked.</p>
+      <p><b>It has tried no AI yet.</b> A test with no trial behind it says “sealing now”. A failed test stays on this page, in red.</p>
+      <p><b>Its numbers may be wrong.</b> Half right, 80 in 100, 50 questions: chosen before any AI was tried. If they prove too hard or too easy, the law gets a new version, in the open.</p>
+      <p><b>A strong AI can hold a small seat.</b> An AI that is good at many things, with an honest card for one, is trusted for that one.</p></div></details>
+    <details class="honest reveal"><summary>Who it is for</summary><div class="in">
+      <p><b>The boss.</b> No AI in your business acts on its own say-so. A person grants each seat, and can take it back.</p>
+      <p><b>Risk and audit.</b> For each AI: what it claimed, the exam it sat, the score, and who said yes. All on record.</p>
+      <p><b>The technology lead.</b> A new AI can be tried at the door in an afternoon. A weak one is turned away with the reason.</p>
+      <p><b>The person who runs the day.</b> An AI that does not know says “I can’t tell”. It does not guess.</p>
+      <p>Supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a>; support is agreed per deployment, in each deployment's agreement.</p></div></details>
+    <details class="honest reveal"><summary>Where it comes from, and what comes next</summary><div class="in">
+      <p><b>Where it comes from.</b> Every build of ours passes a birth check of four parts: say what you are, check yourself, say how to remove you, know your limits. This law asks the same four of a whole AI.</p>
+      <p><b>What comes next.</b> The first trial, on AIs running on one laptop. Then a chamber, where several AIs answer the same question apart and only checked answers stand.</p></div></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div><div class="brand">The Constitution</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.</div></div>
+    <div class="taglist"><span>›</span> AI you own. Proof you can run again.<br><span>›</span> Checked, or thrown away. Shown either way.</div>
+  </div>
+</footer>
+<script type="module">
+/*KERNELS*/
+
+/*APP*/
+</script>
+</body>
+</html>
