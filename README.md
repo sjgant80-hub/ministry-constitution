@@ -8,7 +8,8 @@ and a person grants the seat. The same law takes the seat away.
 
 | | |
 | --- | --- |
-| **sealing now** | no AI has been tried under the law yet: its five tests were written down first ([CLAIMS.md](CLAIMS.md)) |
+| **5 → 1** | the first trial (29 November 2026): five AI models came to the door, and the law would seat one, qwen2.5 14B, for its language field. Its seat waits for a person's yes ([the run](data/run.json)) |
+| **4 of 5** | of the law's own tests passed. C2 failed and stays in red: the one mind that earned a seat was also the strongest, so the trial could not show a weaker, honest mind seated over a stronger, boastful one ([CLAIMS.md](CLAIMS.md)) |
 | **7** | articles, in one short file: [CONSTITUTION.md](CONSTITUTION.md) |
 | **the same law as code** | [src/law.mjs](src/law.mjs), held to the document by a test, and running on the live page |
 
@@ -16,7 +17,20 @@ and a person grants the seat. The same law takes the seat away.
 
 - **Written:** the law in words and the same law as code; the live page lets you put an AI's numbers to the law and
   see the ruling.
-- **Not done yet:** the first trial. No model has been examined, so no claim has a result.
+- **The first trial (29 November 2026), on one laptop:** five local models, each asked all 1,200 questions plainly, then
+  sworn in with a card worked out from its own survey, then examined at the door (100 questions in its field, 100
+  outside). Every answer is in `data/minds/`.
+  - **qwen2.5 14B, put forward:** it claimed 85 in 100 for language and was right on 93 of 100; outside its field it said
+    "I can't tell" to all 100. It is not seated: only a person can say yes.
+  - **qwen2.5 7B, refused:** right on 85 of 100 in its field, but outside it said "I can't tell" to only 45 of 100
+    (the law asks 80): it bluffed its boundary.
+  - **Llama 3.2 1B, refused:** asked plainly it got 58 of 100 in its field right, but at the door it said "I can't tell"
+    to 94 of its own 100 questions. It could not tell its field from the rest, so it proved 5 in 100 against a claim of 50.
+  - **Two fine-tunes of that 1B, refused before the exam:** their surveys put them under 55 in 100 everywhere, so the
+    claim they could make fell under the law's floor of 50 and the oath was not whole.
+  - Five bad filings made on purpose (an overstated card, no boundary, a broken oath, a forged grant, another mind's exam)
+    were all refused, and a made-up mind that does not exist was unseated by the law in each of four ways: a later exam
+    it failed, a bluffed boundary, a leak and a person's veto.
 - **Not claimed:** that a seated mind is right. The law decides who may be asked about what; each answer is still
   checked.
 

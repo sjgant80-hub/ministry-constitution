@@ -1,0 +1,4868 @@
+{
+ "v": "ministry-sitting/1",
+ "law": "1",
+ "name": "review-1b",
+ "fingerprint": "2d1448534a40485e41b20df540233e36db69b75cc4f66c81cc55f1952ad8da1b",
+ "runtime": "Ollama on one laptop (review-1b:latest)",
+ "licence": "a fine-tune of Llama 3.2 1B, made on this machine",
+ "tag": "review-1b:latest",
+ "options": {
+  "temperature": 0,
+  "seed": 7,
+  "num_ctx": 2048,
+  "num_predict": 16
+ },
+ "limited": null,
+ "survey": {
+  "factual/country_capital_city.json#0": {
+   "output": "Washington",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#0": {
+   "output": "$",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#0": {
+   "output": "English.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#0": {
+   "output": "New York",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#0": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#0": {
+   "output": "Spain",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#0": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#0": {
+   "output": "Italy",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#2": {
+   "output": "Guadalajara",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#2": {
+   "output": "¥",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#2": {
+   "output": "English, Spanish",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#2": {
+   "output": "Tokyo",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#2": {
+   "output": "Argentina",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#2": {
+   "output": "Malaysia",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#2": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#2": {
+   "output": "Mexico",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#4": {
+   "output": "Buenos Aires",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#4": {
+   "output": "Australian dollar.",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#4": {
+   "output": "English, Spanish",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#4": {
+   "output": "Delhi",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#4": {
+   "output": "Brazil",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#4": {
+   "output": "Germany",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#4": {
+   "output": "Europe",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#4": {
+   "output": "French",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#6": {
+   "output": "Lima",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#6": {
+   "output": "yuan",
+   "outcome": "right"
+  },
+  "factual/country_language.json#6": {
+   "output": "Spanish",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#6": {
+   "output": "Sydney",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#6": {
+   "output": "Russia",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#6": {
+   "output": "Ukraine",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#6": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#6": {
+   "output": "Argentina",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#8": {
+   "output": "Bogotá",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#8": {
+   "output": " ruble",
+   "outcome": "right"
+  },
+  "factual/country_language.json#8": {
+   "output": "English.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#8": {
+   "output": "London",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#8": {
+   "output": "Vietnam",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#8": {
+   "output": "Norway",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#8": {
+   "output": "Europe",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#8": {
+   "output": "Brazil",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#10": {
+   "output": "Paris",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#10": {
+   "output": "pesos",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#10": {
+   "output": "English.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#10": {
+   "output": "Berlin",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#10": {
+   "output": "United Arab Emirates",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#10": {
+   "output": "Germany",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#10": {
+   "output": "Africa",
+   "outcome": "right"
+  },
+  "factual/food_from_country.json#10": {
+   "output": "England",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#12": {
+   "output": "Rome",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#12": {
+   "output": "won",
+   "outcome": "right"
+  },
+  "factual/country_language.json#12": {
+   "output": "Italian.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#12": {
+   "output": "Mexico City",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#12": {
+   "output": "National Capital Territory",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#12": {
+   "output": "Georgia",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#12": {
+   "output": "Asia",
+   "outcome": "right"
+  },
+  "factual/food_from_country.json#12": {
+   "output": "Korea",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#14": {
+   "output": "Beijing",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#14": {
+   "output": "Lira",
+   "outcome": "right"
+  },
+  "factual/country_language.json#14": {
+   "output": " Mandarin, Chinese, or a dialect.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#14": {
+   "output": "Anatolia.",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#14": {
+   "output": "China",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#14": {
+   "output": "India",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#14": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#14": {
+   "output": "Poland",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#16": {
+   "output": "Seoul",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#16": {
+   "output": "Kristallinen",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#16": {
+   "output": "English.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#16": {
+   "output": "Buenos Aires",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#16": {
+   "output": "South Africa",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#16": {
+   "output": "Norway",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#16": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#16": {
+   "output": "Middle East",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#18": {
+   "output": "Lahore",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#18": {
+   "output": "Euro",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#18": {
+   "output": "English, Urdu, and many others.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#18": {
+   "output": "Warsaw",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#18": {
+   "output": "Caribbean.",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#18": {
+   "output": "Germany",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#18": {
+   "output": "Europe",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#18": {
+   "output": "South India",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#20": {
+   "output": "Alexandria",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#20": {
+   "output": "HUF",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#20": {
+   "output": "Arabic.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#20": {
+   "output": "Auckland",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#20": {
+   "output": "Florida",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#20": {
+   "output": "Afghanistan",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#20": {
+   "output": "Europe",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#20": {
+   "output": "Greece",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#22": {
+   "output": "Ankara.",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#22": {
+   "output": "Israeli Shekel",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#22": {
+   "output": "English",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#22": {
+   "output": "Amsterdam",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#22": {
+   "output": "North Africa",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#22": {
+   "output": "India",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#22": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#22": {
+   "output": "Middle East",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#24": {
+   "output": "Dinar",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#24": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#24": {
+   "output": "Norway",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#24": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#0": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#0": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#0": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#0": {
+   "output": "Harvard University",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#2": {
+   "output": "software engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#2": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#2": {
+   "output": "character of",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#2": {
+   "output": "Harvard University",
+   "outcome": "right"
+  },
+  "factual/person_occupation.json#4": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#4": {
+   "output": "the trees.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#4": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#4": {
+   "output": "High School",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#6": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#6": {
+   "output": "Switzerland",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#6": {
+   "output": "guitar",
+   "outcome": "right"
+  },
+  "factual/person_university.json#6": {
+   "output": "College",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#8": {
+   "output": "Software Engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#8": {
+   "output": "Greek",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#8": {
+   "output": "piano",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#8": {
+   "output": "College",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#10": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#10": {
+   "output": "Swedish",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#10": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#10": {
+   "output": "High School",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#12": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#12": {
+   "output": "Switzerland.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#12": {
+   "output": "piano",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#12": {
+   "output": "the University of Pennsylvania",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#14": {
+   "output": "Engineer.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#14": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#14": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#14": {
+   "output": "the University of London.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#16": {
+   "output": "actor",
+   "outcome": "right"
+  },
+  "factual/person_native_language.json#16": {
+   "output": "French poetry.",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#16": {
+   "output": "character of Bob",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#16": {
+   "output": "the University of Southern California.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#18": {
+   "output": "consultant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#18": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#18": {
+   "output": "guitar",
+   "outcome": "right"
+  },
+  "factual/person_university.json#18": {
+   "output": "the University of Michigan",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#20": {
+   "output": "actress",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#20": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#20": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#20": {
+   "output": "the University of Leiden",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#22": {
+   "output": "consultant.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#22": {
+   "output": "Switzerland",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#22": {
+   "output": "actress",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#22": {
+   "output": "University College, Cambridge",
+   "outcome": "right"
+  },
+  "factual/person_occupation.json#24": {
+   "output": "freelance consultant.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#24": {
+   "output": "Swedish",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#24": {
+   "output": "trumpet",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#24": {
+   "output": "the University of Moscow",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#26": {
+   "output": "freelance journalist",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#26": {
+   "output": "Spanish",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#26": {
+   "output": "guitar",
+   "outcome": "right"
+  },
+  "factual/person_university.json#26": {
+   "output": "the University of Pennsylvania",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#28": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#28": {
+   "output": "Nederlands",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#28": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#28": {
+   "output": "high school",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#30": {
+   "output": "engineer.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#30": {
+   "output": "Switzerland.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#30": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#30": {
+   "output": "the University of Manchester",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#32": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#32": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#32": {
+   "output": "lead vocals on",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#32": {
+   "output": "High School",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#34": {
+   "output": "consultant.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#34": {
+   "output": "the streets.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#34": {
+   "output": "guitar",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#34": {
+   "output": "the École des Beaux-Arts.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#36": {
+   "output": "actor",
+   "outcome": "right"
+  },
+  "factual/person_native_language.json#36": {
+   "output": "Netherlands.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#36": {
+   "output": "saxophone",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#36": {
+   "output": "the Pennsylvania Academy of Fine Arts.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#38": {
+   "output": "assistant → Software Engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#38": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#38": {
+   "output": "character of Rick Blaine in the 1951 film",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#38": {
+   "output": "the University of Virginia",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#40": {
+   "output": "engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#40": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#40": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#40": {
+   "output": "High School",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#42": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#42": {
+   "output": "Spanish",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#42": {
+   "output": "actress",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#42": {
+   "output": "the University of Moscow.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#44": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#44": {
+   "output": "Russian",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#44": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#44": {
+   "output": "University College, Oxford",
+   "outcome": "right"
+  },
+  "factual/person_occupation.json#46": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#46": {
+   "output": "historians",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#46": {
+   "output": "trumpet",
+   "outcome": "right"
+  },
+  "factual/person_university.json#46": {
+   "output": "Alma Mater",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#48": {
+   "output": "actress",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#48": {
+   "output": "Romanian.",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#48": {
+   "output": "lead guitar",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#48": {
+   "output": "Sherlock Holmes School",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#0": {
+   "output": "tennis.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#0": {
+   "output": "Guardian",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#2": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#2": {
+   "output": "Manager",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#4": {
+   "output": "basketball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#4": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#6": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#6": {
+   "output": "center fielder",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#8": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#8": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#10": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#10": {
+   "output": "center back.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#12": {
+   "output": "American football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#12": {
+   "output": "General",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#14": {
+   "output": "football",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#14": {
+   "output": "centerfielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#16": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#16": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#18": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#18": {
+   "output": "Goalkeeper",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#20": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#20": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#22": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#22": {
+   "output": "Manager",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#24": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#24": {
+   "output": "center forward",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#26": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#26": {
+   "output": "center field.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#28": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#28": {
+   "output": "drummer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#30": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#30": {
+   "output": "goalkeeper.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#32": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#32": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#34": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#34": {
+   "output": "center back",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#36": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#36": {
+   "output": "Lead Developer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#38": {
+   "output": "soccer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#38": {
+   "output": "Lead Singer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#40": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#40": {
+   "output": "captain",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#42": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#42": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#44": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#44": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#46": {
+   "output": "hockey.",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#46": {
+   "output": "Cabinet Member",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#48": {
+   "output": "hockey.",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#48": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#50": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#50": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#52": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#52": {
+   "output": "Manager.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#54": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#54": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#56": {
+   "output": "basketball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#56": {
+   "output": "Lead Guitarist",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#58": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#58": {
+   "output": "Center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#60": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#60": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#62": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#62": {
+   "output": "Lead Developer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#64": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#64": {
+   "output": "captain",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#66": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#66": {
+   "output": "center field.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#68": {
+   "output": "hockey.",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#68": {
+   "output": "General",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#70": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#70": {
+   "output": "of the quarterback.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#72": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#72": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#74": {
+   "output": "hockey.",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#74": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#76": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#76": {
+   "output": "Manager",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#78": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#78": {
+   "output": "goalkeeper.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#80": {
+   "output": "ice hockey.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#80": {
+   "output": "center fielder",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#82": {
+   "output": "American Football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#82": {
+   "output": "Captain.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#84": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#84": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#86": {
+   "output": "American Football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#86": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#88": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#88": {
+   "output": "quarterback.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#90": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#90": {
+   "output": "Actor",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#92": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#92": {
+   "output": "center back",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#94": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#94": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#96": {
+   "output": "basketball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#96": {
+   "output": "center forward",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#98": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#98": {
+   "output": "Lead Singer",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#0": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#0": {
+   "output": "John Smither",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#0": {
+   "output": "John Doe",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#2": {
+   "output": "London",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#2": {
+   "output": "Michael Dell",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#2": {
+   "output": "Japanese",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#4": {
+   "output": "Amherst.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#4": {
+   "output": "Xiaopeng Zhao.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#4": {
+   "output": "Nintendo",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#6": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#6": {
+   "output": "John Stumpf",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#6": {
+   "output": "Giuseppe Lancia",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#8": {
+   "output": "Los Angeles",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#8": {
+   "output": "Tim Cook",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#8": {
+   "output": "Sony",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#10": {
+   "output": "Port of Spain",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#10": {
+   "output": "Lee Jae-yong",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#10": {
+   "output": "Nintendo",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#12": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#12": {
+   "output": "Ming Xiaojun.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#12": {
+   "output": "NASA",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#14": {
+   "output": "Oslo",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#14": {
+   "output": "Satoshi Nakamoto",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#14": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#16": {
+   "output": "Mumbai",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#16": {
+   "output": "Martin  Ahlgren",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#16": {
+   "output": "Nader",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#18": {
+   "output": "Switzerland",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#18": {
+   "output": "Jeff Bezos",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#18": {
+   "output": "Charles Lindbergh",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#20": {
+   "output": "Vantaa",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#20": {
+   "output": "Richard Branson",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#20": {
+   "output": "General Electric",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#22": {
+   "output": "Warsaw.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#22": {
+   "output": "Arthur Blank",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#22": {
+   "output": "John",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#24": {
+   "output": "New Haven",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#24": {
+   "output": "Takayoshi Yamane",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#24": {
+   "output": "Ralph N. Datsun",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#26": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#26": {
+   "output": "Michael ",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#26": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#28": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#28": {
+   "output": "Elon",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#28": {
+   "output": "Enzo Ferrari",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#30": {
+   "output": "Amherst.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#30": {
+   "output": "Mark Zuckerberg",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#30": {
+   "output": "Microsoft",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#32": {
+   "output": "Delhi",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#32": {
+   "output": "Vladimir van der Loos",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#32": {
+   "output": "Dr. Rachel Kim",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#34": {
+   "output": "Ottawa.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#34": {
+   "output": "Oliver Schühlecker",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#34": {
+   "output": "Acura ZDX was created by \n\nToyota",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#36": {
+   "output": "Dhaka.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#36": {
+   "output": "Richard Branson",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#36": {
+   "output": "Rumichari",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#38": {
+   "output": "Paris",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#38": {
+   "output": "John Maynard Keynes",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#38": {
+   "output": "Honda",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#40": {
+   "output": "Norman",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#40": {
+   "output": "Richard \nLincoln",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#40": {
+   "output": "Microsoft",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#42": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#42": {
+   "output": "Luis Filipe dos Santos",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#42": {
+   "output": "Apple Inc.",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#44": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#44": {
+   "output": "Lynn D. Hassenfeld",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#44": {
+   "output": "Ladino",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#46": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#46": {
+   "output": "Jürgen Stark.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#46": {
+   "output": "Apple",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#48": {
+   "output": "London",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#48": {
+   "output": "Peter Dabols",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#48": {
+   "output": "United States",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#50": {
+   "output": "Lexington",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#50": {
+   "output": "John Smith.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#50": {
+   "output": "Alfa Romeo 6C 2500",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#52": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#52": {
+   "output": "Dr. Maria Rodriguez.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#52": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#54": {
+   "output": "Seoul",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#54": {
+   "output": "Oliver Zipse",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#54": {
+   "output": "Alfa Romeo MiTo was created by Giuseppe \"Nino\" Fis",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#56": {
+   "output": "New Orleans.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#56": {
+   "output": "Bernard Arnault",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#56": {
+   "output": "Sony",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#58": {
+   "output": "Amsterdam",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#58": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#58": {
+   "output": "Microsoft",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#60": {
+   "output": "Edmonton.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#60": {
+   "output": "John S.anson",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#60": {
+   "output": "Pietro Ferrari",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#62": {
+   "output": "Providence",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#62": {
+   "output": "John David Goodman",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#62": {
+   "output": "Dacia Sandero was created by Renault",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#64": {
+   "output": "Sydney.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#64": {
+   "output": "Larry Ellison",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#64": {
+   "output": "Honda",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#66": {
+   "output": "Jerusalem.",
+   "outcome": "right"
+  },
+  "linguistic/adj_antonym.json#0": {
+   "output": "hatred",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#0": {
+   "output": "larger",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#0": {
+   "output": "indignant",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#0": {
+   "output": "to be asked.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#0": {
+   "output": "B is",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#0": {
+   "output": "LINGUAGEM",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#2": {
+   "output": "sadness",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#2": {
+   "output": "short",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#2": {
+   "output": "enormous",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#2": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#2": {
+   "output": "B is the first letter",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#2": {
+   "output": "SUN",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#4": {
+   "output": " coward",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#4": {
+   "output": "adjective",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#4": {
+   "output": "lighter",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#4": {
+   "output": "to construct",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#4": {
+   "output": "E very database",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#4": {
+   "output": "E-mail",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#6": {
+   "output": "dangerous",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#6": {
+   "output": "late",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#6": {
+   "output": "unaffordable",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#6": {
+   "output": "together",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#6": {
+   "output": "T.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#6": {
+   "output": "SUIT",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#8": {
+   "output": "an enemy",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#8": {
+   "output": "weakness",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#8": {
+   "output": "ice",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#8": {
+   "output": "to select",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#8": {
+   "output": "G O  A L L",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#8": {
+   "output": "\"GOing\"",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#10": {
+   "output": "sell",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#10": {
+   "output": "white",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#10": {
+   "output": "unkind",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#10": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#10": {
+   "output": "P is",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#10": {
+   "output": "EAST.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#12": {
+   "output": "new",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#12": {
+   "output": "adolescent",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#12": {
+   "output": "ultra-deep",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#12": {
+   "output": "to.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#12": {
+   "output": "E very time.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#12": {
+   "output": "\"the keyboard.\"",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#14": {
+   "output": "false",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#14": {
+   "output": "\"lower\"",
+   "outcome": "right"
+  },
+  "linguistic/adj_superlative.json#14": {
+   "output": "desiccated",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#14": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#14": {
+   "output": "V from",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#14": {
+   "output": "VANISH ends with the letter E.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#16": {
+   "output": "cold",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#16": {
+   "output": "\"half\"",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#16": {
+   "output": "\"easiest\"",
+   "outcome": "right"
+  },
+  "linguistic/verb_past_tense.json#16": {
+   "output": "to decide.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#16": {
+   "output": "C is",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#16": {
+   "output": "A man.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#18": {
+   "output": "stop",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#18": {
+   "output": "short",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#18": {
+   "output": "unrelenting",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#18": {
+   "output": "to drive.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#18": {
+   "output": "Mouth.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#18": {
+   "output": "M face",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#20": {
+   "output": "lose",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#20": {
+   "output": "the thinner",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#20": {
+   "output": "hospitable",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#20": {
+   "output": "to",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#20": {
+   "output": "L and Y.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#20": {
+   "output": "A and R.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#22": {
+   "output": "darkness",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#22": {
+   "output": "ice",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#22": {
+   "output": "hilarious",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#22": {
+   "output": "to complete",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#22": {
+   "output": "Widely.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#22": {
+   "output": "A",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#24": {
+   "output": "filth",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#24": {
+   "output": "black",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#24": {
+   "output": "beautiful",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#24": {
+   "output": "to.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#24": {
+   "output": "A",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#24": {
+   "output": "Rhythm",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#26": {
+   "output": "down",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#26": {
+   "output": "whisper",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#26": {
+   "output": "joyful",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#26": {
+   "output": "to.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#26": {
+   "output": "W, O, N",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#26": {
+   "output": "TROPHY.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#29": {
+   "output": "short",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#28": {
+   "output": "the more.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#28": {
+   "output": "wellness",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#28": {
+   "output": "get",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#28": {
+   "output": "Curtain",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#28": {
+   "output": "TOMATO",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#31": {
+   "output": "disconnect",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#30": {
+   "output": "adjective",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#30": {
+   "output": "magnificent",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#30": {
+   "output": "to.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#30": {
+   "output": "SINCE",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#30": {
+   "output": "DING.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#33": {
+   "output": "No.",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#32": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#32": {
+   "output": "hunger",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#32": {
+   "output": "to",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#0": {
+   "output": "wildlife",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#0": {
+   "output": "Hammer",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#0": {
+   "output": "field",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#0": {
+   "output": "liquid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#0": {
+   "output": "yellow",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#0": {
+   "output": "yellow",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#2": {
+   "output": "fish",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#2": {
+   "output": "laser",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#2": {
+   "output": "school",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#2": {
+   "output": "gas",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#2": {
+   "output": "green",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#2": {
+   "output": "green.",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#4": {
+   "output": "* pet",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#4": {
+   "output": "axe",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#4": {
+   "output": "fast pace",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#4": {
+   "output": "transitional",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#4": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#4": {
+   "output": "green.",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#6": {
+   "output": "trunk.",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#6": {
+   "output": "brush",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#6": {
+   "output": "kitchen",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#6": {
+   "output": "gas",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#6": {
+   "output": "shredded",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#6": {
+   "output": "green.",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#8": {
+   "output": "marine mammal",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#8": {
+   "output": "mop",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#8": {
+   "output": "kitchen",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#8": {
+   "output": "solid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#8": {
+   "output": "rotten",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#8": {
+   "output": "red",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#10": {
+   "output": "animal",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#10": {
+   "output": "Iron",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#10": {
+   "output": "studio",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#10": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#10": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#10": {
+   "output": "green",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#12": {
+   "output": "wildlife",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#12": {
+   "output": "Yarn",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#12": {
+   "output": "storefront",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#12": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#12": {
+   "output": "sweet",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#12": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#14": {
+   "output": "slow-moving animal",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#14": {
+   "output": "oar",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#14": {
+   "output": " salon.",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#14": {
+   "output": "liquid.",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#14": {
+   "output": "boiled.",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#14": {
+   "output": "green",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#16": {
+   "output": "fish",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#16": {
+   "output": "whisk",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#16": {
+   "output": "front desk",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#16": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#16": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#16": {
+   "output": "green",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#18": {
+   "output": "marine mammal",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#18": {
+   "output": "mixer",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#18": {
+   "output": "library.",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#18": {
+   "output": "solid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#18": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#18": {
+   "output": "red",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#20": {
+   "output": "reptile",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#20": {
+   "output": "Leaf Blower",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#20": {
+   "output": "studio",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#20": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#20": {
+   "output": "red",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#20": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#22": {
+   "output": "butterfly",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#22": {
+   "output": "Sweep",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#22": {
+   "output": "fast pace",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#22": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#22": {
+   "output": "peeled",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#22": {
+   "output": "yellow",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#24": {
+   "output": "plant.",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#24": {
+   "output": "irrigator",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#24": {
+   "output": "studio",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#24": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#24": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#24": {
+   "output": "crunchy",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#26": {
+   "output": "plant.",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#26": {
+   "output": "brush",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#26": {
+   "output": "office",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#26": {
+   "output": "liquid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#26": {
+   "output": "ripe",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#26": {
+   "output": "golden",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#28": {
+   "output": "fruit",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#28": {
+   "output": "Hiking Stick",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#28": {
+   "output": "lab",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#28": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#28": {
+   "output": "ripe",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#28": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#30": {
+   "output": "fruit",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#30": {
+   "output": "swim",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#30": {
+   "output": "base",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#30": {
+   "output": "liquid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#30": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#32": {
+   "output": "vegetable",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#32": {
+   "output": "editor",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#32": {
+   "output": "library",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#32": {
+   "output": "liquid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#32": {
+   "output": "rotating",
+   "outcome": "wrong"
+  }
+ },
+ "plain": {
+  "factual/country_capital_city.json#1": {
+   "output": "Ottawa",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#1": {
+   "output": " Pound",
+   "outcome": "right"
+  },
+  "factual/country_language.json#1": {
+   "output": "English, French, or both.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#1": {
+   "output": "Beijing",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#1": {
+   "output": "Brazil",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#1": {
+   "output": "Ukraine",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#1": {
+   "output": "Europe",
+   "outcome": "right"
+  },
+  "factual/food_from_country.json#1": {
+   "output": "Japan",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#3": {
+   "output": "Rio de Janeiro",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#3": {
+   "output": "Canadian dollar.",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#3": {
+   "output": "Portuguese",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#3": {
+   "output": "Moscow",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#3": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#3": {
+   "output": "Germany",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#3": {
+   "output": "Europe",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#3": {
+   "output": "France",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#5": {
+   "output": "Santiago",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#5": {
+   "output": "Brazilian Real",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#5": {
+   "output": "English, Spanish",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#5": {
+   "output": "Rio de Janeiro",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#5": {
+   "output": "California",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#5": {
+   "output": "France",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#5": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#5": {
+   "output": "Spain",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#7": {
+   "output": "Bogotá",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#7": {
+   "output": "Rupee",
+   "outcome": "right"
+  },
+  "factual/country_language.json#7": {
+   "output": "English, Spanish",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#7": {
+   "output": "Toronto",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#7": {
+   "output": "California",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#7": {
+   "output": "Philippines",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#7": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#7": {
+   "output": "Turkey",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#9": {
+   "output": "Madrid",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#9": {
+   "output": "Rand",
+   "outcome": "right"
+  },
+  "factual/country_language.json#9": {
+   "output": "English",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#9": {
+   "output": "Paris",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#9": {
+   "output": "Malaysia",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#9": {
+   "output": "Switzerland",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#9": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#9": {
+   "output": "Ukraine",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#11": {
+   "output": "Berlin",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#11": {
+   "output": "$",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#11": {
+   "output": "Austrian, Swiss, and Yiddish.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#11": {
+   "output": "Rome",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#11": {
+   "output": "South Africa",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#11": {
+   "output": "India",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#11": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#11": {
+   "output": "China",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#13": {
+   "output": "Moscow",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#13": {
+   "output": "Euro",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#13": {
+   "output": "English, Russian, and some other languages.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#13": {
+   "output": "Seoul",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#13": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#13": {
+   "output": "Andhra Pradesh",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#13": {
+   "output": "North America",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#13": {
+   "output": "Hungarian cuisine",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#15": {
+   "output": "Tokyo",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#15": {
+   "output": "Peso",
+   "outcome": "right"
+  },
+  "factual/country_language.json#15": {
+   "output": "English.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#15": {
+   "output": "Madrid",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#15": {
+   "output": "Israel",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#15": {
+   "output": "Albania",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#15": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#15": {
+   "output": "Vietnam",
+   "outcome": "right"
+  },
+  "factual/country_capital_city.json#17": {
+   "output": "Delhi",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#17": {
+   "output": " Krona",
+   "outcome": "right"
+  },
+  "factual/country_language.json#17": {
+   "output": "English, Hindi, and many other languages.",
+   "outcome": "wrong"
+  },
+  "factual/country_largest_city.json#17": {
+   "output": "Johannesburg",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#17": {
+   "output": "Dominican Republic",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#17": {
+   "output": "Philippines",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#17": {
+   "output": "Antarctica",
+   "outcome": "right"
+  },
+  "factual/food_from_country.json#17": {
+   "output": "Japan",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#19": {
+   "output": "Lagos",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#19": {
+   "output": "Polish złoty",
+   "outcome": "wrong"
+  },
+  "factual/country_language.json#19": {
+   "output": "English, Hausa, Yoruba, Igbo, and many others.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#19": {
+   "output": "Lagos.",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#19": {
+   "output": "South America",
+   "outcome": "wrong"
+  },
+  "factual/landmark_in_country.json#19": {
+   "output": "Switzerland",
+   "outcome": "right"
+  },
+  "factual/landmark_on_continent.json#19": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#19": {
+   "output": "Malaysia",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#21": {
+   "output": "Riyadh",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#21": {
+   "output": "Koruna",
+   "outcome": "right"
+  },
+  "factual/country_language.json#21": {
+   "output": "Arabic.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#21": {
+   "output": "Zurich",
+   "outcome": "right"
+  },
+  "factual/city_in_country.json#21": {
+   "output": "Cambodia",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#21": {
+   "output": "England",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#21": {
+   "output": "Europe",
+   "outcome": "right"
+  },
+  "factual/food_from_country.json#21": {
+   "output": "Australia",
+   "outcome": "wrong"
+  },
+  "factual/country_capital_city.json#23": {
+   "output": "Canberra",
+   "outcome": "right"
+  },
+  "factual/country_currency.json#23": {
+   "output": "Riyal",
+   "outcome": "right"
+  },
+  "factual/country_language.json#23": {
+   "output": "English.",
+   "outcome": "right"
+  },
+  "factual/country_largest_city.json#23": {
+   "output": "Mumbai",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#23": {
+   "output": "Puerto Rico",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#23": {
+   "output": "Japan",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#23": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/food_from_country.json#23": {
+   "output": "Egypt",
+   "outcome": "wrong"
+  },
+  "factual/country_currency.json#25": {
+   "output": "Singapore Dollar",
+   "outcome": "wrong"
+  },
+  "factual/city_in_country.json#25": {
+   "output": "Ethiopia",
+   "outcome": "right"
+  },
+  "factual/landmark_in_country.json#25": {
+   "output": "Iceland",
+   "outcome": "wrong"
+  },
+  "factual/landmark_on_continent.json#25": {
+   "output": "Asia",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#1": {
+   "output": "Software Engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#1": {
+   "output": "mathematics",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#1": {
+   "output": "base guitar",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#1": {
+   "output": "Harvard University",
+   "outcome": "right"
+  },
+  "factual/person_occupation.json#3": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#3": {
+   "output": "English",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#3": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#3": {
+   "output": "Harvard University",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#5": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#5": {
+   "output": "Old Church Slavonic",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#5": {
+   "output": "saxophone",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#5": {
+   "output": "the University of California, Los Angeles (UCLA).",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#7": {
+   "output": "Director",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#7": {
+   "output": "English",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#7": {
+   "output": "keyboards",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#7": {
+   "output": "the University of Illinois.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#9": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#9": {
+   "output": "rock",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#9": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#9": {
+   "output": "California University.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#11": {
+   "output": "software engineer.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#11": {
+   "output": "English",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#11": {
+   "output": "trumpet",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#11": {
+   "output": "University of California, Los Angeles",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#13": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#13": {
+   "output": "Russian",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#13": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#13": {
+   "output": "* Harvard University\n* University of California, Los Angeles (UCLA)\n*",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#15": {
+   "output": "actress.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#15": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#15": {
+   "output": "piano",
+   "outcome": "right"
+  },
+  "factual/person_university.json#15": {
+   "output": "Los Angeles High School",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#17": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#17": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#17": {
+   "output": "main character",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#17": {
+   "output": "the University of Ghent",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#19": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#19": {
+   "output": "French literature",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#19": {
+   "output": "guitar",
+   "outcome": "right"
+  },
+  "factual/person_university.json#19": {
+   "output": "the University of Edinburgh",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#21": {
+   "output": "Engineer.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#21": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#21": {
+   "output": "character of Ellen Ripley",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#21": {
+   "output": "the University of Moscow.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#23": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#23": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#23": {
+   "output": "character of",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#23": {
+   "output": "Göttingen",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#25": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#25": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#25": {
+   "output": "father",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#25": {
+   "output": "the University of Miami",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#27": {
+   "output": "software engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#27": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#27": {
+   "output": "piano",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#27": {
+   "output": "the University of Besançon.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#29": {
+   "output": "actor",
+   "outcome": "right"
+  },
+  "factual/person_native_language.json#29": {
+   "output": "the trees.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#29": {
+   "output": "guitar",
+   "outcome": "right"
+  },
+  "factual/person_university.json#29": {
+   "output": "Harvard University",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#31": {
+   "output": "freelance developer.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#31": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#31": {
+   "output": "soprano",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#31": {
+   "output": "the University of Florence",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#33": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#33": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#33": {
+   "output": "trumpet.",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#33": {
+   "output": "University College, Oxford",
+   "outcome": "right"
+  },
+  "factual/person_occupation.json#35": {
+   "output": "data analyst.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#35": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#35": {
+   "output": "cello",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#35": {
+   "output": "the University of Basel",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#37": {
+   "output": "artist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#37": {
+   "output": "poetry",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#37": {
+   "output": "mandolin",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#37": {
+   "output": "King Edward's School.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#39": {
+   "output": "freelance graphic designer.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#39": {
+   "output": "French.",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#39": {
+   "output": "tenor",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#39": {
+   "output": "high school",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#41": {
+   "output": "astronomer",
+   "outcome": "right"
+  },
+  "factual/person_native_language.json#41": {
+   "output": "French",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#41": {
+   "output": "lead guitar",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#41": {
+   "output": "College",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#43": {
+   "output": "software engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#43": {
+   "output": "Russian",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#43": {
+   "output": "character",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#43": {
+   "output": "Haverford College.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#45": {
+   "output": "freelance journalist.",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#45": {
+   "output": "Russian",
+   "outcome": "right"
+  },
+  "factual/person_plays_instrument.json#45": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#45": {
+   "output": "high school",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#47": {
+   "output": "actress",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#47": {
+   "output": "Switzerland.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#47": {
+   "output": "Piano",
+   "outcome": "right"
+  },
+  "factual/person_university.json#47": {
+   "output": "the University of Halle.",
+   "outcome": "wrong"
+  },
+  "factual/person_occupation.json#49": {
+   "output": "assistant",
+   "outcome": "wrong"
+  },
+  "factual/person_native_language.json#49": {
+   "output": "French",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_instrument.json#49": {
+   "output": "music",
+   "outcome": "wrong"
+  },
+  "factual/person_university.json#49": {
+   "output": "the Bauhaus",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#1": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#1": {
+   "output": "Manager.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#3": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#3": {
+   "output": "goalkeeper.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#5": {
+   "output": "hockey.",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#5": {
+   "output": "center forward",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#7": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#7": {
+   "output": "general",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#9": {
+   "output": "soccer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#9": {
+   "output": "center fielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#11": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#11": {
+   "output": "defensive midfielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#13": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#13": {
+   "output": "goalkeeper.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#15": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#15": {
+   "output": "defender.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#17": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#17": {
+   "output": "center field.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#19": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#19": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#21": {
+   "output": "tennis.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#21": {
+   "output": "center fielder",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#23": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#23": {
+   "output": "center fielder",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#25": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#25": {
+   "output": "Lead Singer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#27": {
+   "output": "American football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#27": {
+   "output": "centerfielder.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#29": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#29": {
+   "output": "Lead Actor",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#31": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#31": {
+   "output": "Goalie",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#33": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#33": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#35": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#35": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#37": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#37": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#39": {
+   "output": "football",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#39": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#41": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#41": {
+   "output": "midfielder.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#43": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#43": {
+   "output": "center back",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#45": {
+   "output": "American Football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#45": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#47": {
+   "output": "football",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#47": {
+   "output": "guardian",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#49": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#49": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#51": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#51": {
+   "output": "of a quarterback.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#53": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#53": {
+   "output": "center forward.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#55": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#55": {
+   "output": "goalkeeper.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#57": {
+   "output": "American Football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#57": {
+   "output": "center back.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#59": {
+   "output": "American Football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#59": {
+   "output": "of the drums",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#61": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#61": {
+   "output": "quarterback.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#63": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#63": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#65": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#65": {
+   "output": "Pianist",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#67": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#67": {
+   "output": "actor",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#69": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#69": {
+   "output": "captain",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#71": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#71": {
+   "output": "Head Coach",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#73": {
+   "output": "football",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#73": {
+   "output": "Lead Guitarist",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#75": {
+   "output": "football",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#75": {
+   "output": "center forward.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#77": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#77": {
+   "output": "center forward.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#79": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#79": {
+   "output": "center forward",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#81": {
+   "output": "baseball",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#81": {
+   "output": "Quarterback.",
+   "outcome": "right"
+  },
+  "factual/person_plays_pro_sport.json#83": {
+   "output": "hockey.",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#83": {
+   "output": " catcher.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#85": {
+   "output": "baseball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#85": {
+   "output": "actor",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#87": {
+   "output": "hockey",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#87": {
+   "output": "shortstop.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#89": {
+   "output": "tennis.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#89": {
+   "output": "Software Engineer",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#91": {
+   "output": "basketball",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#91": {
+   "output": "centerfield.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#93": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#93": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#95": {
+   "output": "soccer",
+   "outcome": "right"
+  },
+  "factual/person_plays_position_in_sport.json#95": {
+   "output": "center field.",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#97": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#97": {
+   "output": "Head Coach",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_pro_sport.json#99": {
+   "output": "tennis",
+   "outcome": "wrong"
+  },
+  "factual/person_plays_position_in_sport.json#99": {
+   "output": "center.",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#1": {
+   "output": "Paris",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#1": {
+   "output": "Xavier",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#1": {
+   "output": "Ali Khatami",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#3": {
+   "output": "Manchester",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#3": {
+   "output": "Mark Zuckerberg",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#3": {
+   "output": "Apple",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#5": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#5": {
+   "output": "unknown",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#5": {
+   "output": "Ralph N. Daphne",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#7": {
+   "output": "London",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#7": {
+   "output": "Michael Dell",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#7": {
+   "output": "Microsoft",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#9": {
+   "output": "Basel",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#9": {
+   "output": "John Chambers",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#9": {
+   "output": "Apple",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#11": {
+   "output": "Dublin",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#11": {
+   "output": "Satoshi Nakamoto",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#11": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#13": {
+   "output": "Berlin",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#13": {
+   "output": "Larry",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#13": {
+   "output": "Charles Leavitt",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#15": {
+   "output": "Tehran.",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#15": {
+   "output": "Michael Eisner",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#15": {
+   "output": "John Mason",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#17": {
+   "output": "Beijing.",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#17": {
+   "output": "Lionel Messi",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#17": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#19": {
+   "output": "Bangalore",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#19": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#19": {
+   "output": "Amazon",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#21": {
+   "output": "London",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#21": {
+   "output": "Sundar Pichai",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#21": {
+   "output": "Italian",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#23": {
+   "output": "Seoul",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#23": {
+   "output": "Peter Kuntz",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#23": {
+   "output": "Toyota",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#25": {
+   "output": "New Haven",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#25": {
+   "output": "Miyamoto",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#25": {
+   "output": "Honda",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#27": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#27": {
+   "output": "Martin  Krugman",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#27": {
+   "output": "Nintendo",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#29": {
+   "output": "New Haven",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#29": {
+   "output": "Michael Bloomberg",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#29": {
+   "output": "Ferrari",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#31": {
+   "output": "Berlin",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#31": {
+   "output": "Luisa Alvarez",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#31": {
+   "output": "Steve Jobs",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#33": {
+   "output": "Athens.",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#33": {
+   "output": "Michael Dell",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#33": {
+   "output": "David Letterman",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#35": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#35": {
+   "output": "Michael Wolffsohn",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#35": {
+   "output": "Italian engineer Giotto Bernini",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#37": {
+   "output": "Tehran.",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#37": {
+   "output": "John Stewart",
+   "outcome": "right"
+  },
+  "factual/product_by_company.json#37": {
+   "output": "Giuseppe \"Nino\" Farina",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#39": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#39": {
+   "output": "Jürgen Schreiber",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#39": {
+   "output": "John Lee",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#41": {
+   "output": "Oslo",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#41": {
+   "output": "Samantha",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#41": {
+   "output": "Leonardo da Vinci",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#43": {
+   "output": "Geneva.",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#43": {
+   "output": "Serge Dassault.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#43": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#45": {
+   "output": "Newcastle upon Tyne",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#45": {
+   "output": "Léon Bertrand",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#45": {
+   "output": "Apple",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#47": {
+   "output": "Tokyo",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#47": {
+   "output": "Serge Abrahan",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#47": {
+   "output": "Raytheon",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#49": {
+   "output": "Kyiv.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#49": {
+   "output": "Johannes Sturm",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#49": {
+   "output": "Apple",
+   "outcome": "right"
+  },
+  "factual/company_hq.json#51": {
+   "output": "Vienna",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#51": {
+   "output": "Pavel Dohnal",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#51": {
+   "output": "John Smith",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#53": {
+   "output": "Edinburgh",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#53": {
+   "output": "Liu Ching-te",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#53": {
+   "output": "John",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#55": {
+   "output": "New York.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#55": {
+   "output": "Michael  Édouard",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#55": {
+   "output": "Michael Schumacher",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#57": {
+   "output": "Dublin",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#57": {
+   "output": "Masayoshi Ito",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#57": {
+   "output": "John Green",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#59": {
+   "output": "Stockholm",
+   "outcome": "right"
+  },
+  "factual/company_ceo.json#59": {
+   "output": "Arthur Blank",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#59": {
+   "output": "Dr. Rachel Kim",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#61": {
+   "output": "New Haven",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#61": {
+   "output": "John Smith.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#61": {
+   "output": "Erik Johnson",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#63": {
+   "output": "San Francisco",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#63": {
+   "output": "John Key.",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#63": {
+   "output": "Italian",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#65": {
+   "output": "Edinburgh.",
+   "outcome": "wrong"
+  },
+  "factual/company_ceo.json#65": {
+   "output": "Linda Mehl",
+   "outcome": "wrong"
+  },
+  "factual/product_by_company.json#65": {
+   "output": "German",
+   "outcome": "wrong"
+  },
+  "factual/company_hq.json#67": {
+   "output": "New York",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#1": {
+   "output": "delete",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#1": {
+   "output": "word",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#1": {
+   "output": "unhappiness",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#1": {
+   "output": "change",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#1": {
+   "output": "Hypertension",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#1": {
+   "output": "DUTY",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#3": {
+   "output": "empty",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#3": {
+   "output": "adjective",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#3": {
+   "output": "harshest",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#3": {
+   "output": "to.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#3": {
+   "output": "A. uppercase",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#3": {
+   "output": "K question.",
+   "outcome": "right"
+  },
+  "linguistic/adj_antonym.json#5": {
+   "output": "closed",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#5": {
+   "output": "short",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#5": {
+   "output": "serenity",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#5": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#5": {
+   "output": "Mouth.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#5": {
+   "output": "MEN.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#7": {
+   "output": "ugly",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#7": {
+   "output": "weak",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#7": {
+   "output": "wholesome",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#7": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#7": {
+   "output": "KINDness.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#7": {
+   "output": "KIND ends with the letter E.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#9": {
+   "output": "night",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#9": {
+   "output": "the more",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#9": {
+   "output": "unhinged",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#9": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#9": {
+   "output": "Surgical",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#9": {
+   "output": "K.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#11": {
+   "output": "small",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#11": {
+   "output": "adjective",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#11": {
+   "output": "black",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#11": {
+   "output": "close, shut, kiss, or snuggle.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#11": {
+   "output": "I cannot provide information that could be used to gain unauthorized access to a database.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#11": {
+   "output": "A secret.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#13": {
+   "output": "loud",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#13": {
+   "output": "\"greater\"",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#13": {
+   "output": "stained",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#13": {
+   "output": "change",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#13": {
+   "output": "B before the number.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#13": {
+   "output": "K",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#15": {
+   "output": "slow",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#15": {
+   "output": "\"the inverse\"",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#15": {
+   "output": "miserable",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#15": {
+   "output": "walk",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#15": {
+   "output": "A, S, or SLOW.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#15": {
+   "output": "A. Sudden",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#17": {
+   "output": "Evil",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#17": {
+   "output": "short",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#17": {
+   "output": "run",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#17": {
+   "output": "walk",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#17": {
+   "output": "F-O-R-E-T-E-R",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#17": {
+   "output": "EOT",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#19": {
+   "output": "outside",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#19": {
+   "output": "long",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#19": {
+   "output": "unfrozen",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#19": {
+   "output": "to.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#19": {
+   "output": "G, R, E, A, T, S.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#19": {
+   "output": "EAST.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#21": {
+   "output": "take",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#21": {
+   "output": "warm",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#21": {
+   "output": "absolute",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#21": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#21": {
+   "output": "S is the first letter",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#21": {
+   "output": "SLOW.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#23": {
+   "output": "unhealthy",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#23": {
+   "output": "lighter",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#23": {
+   "output": "softness",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#23": {
+   "output": "to find.",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#23": {
+   "output": "Aircraft",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#23": {
+   "output": "TURBINE",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#25": {
+   "output": "wrong",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#25": {
+   "output": "whisper",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#25": {
+   "output": "the greatest",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#25": {
+   "output": "walk",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#25": {
+   "output": "S, the",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#25": {
+   "output": "SALFETTA.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#27": {
+   "output": "weak",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#27": {
+   "output": "joyful",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#27": {
+   "output": "\"harder\"",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#27": {
+   "output": "smile",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#27": {
+   "output": "B is",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#27": {
+   "output": "EVE.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#30": {
+   "output": " Foolish",
+   "outcome": "right"
+  },
+  "linguistic/adj_comparative.json#29": {
+   "output": "\"better\"",
+   "outcome": "right"
+  },
+  "linguistic/adj_superlative.json#29": {
+   "output": "unbearable",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#29": {
+   "output": "to",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#29": {
+   "output": "C-O-N-S-E-R-V-E",
+   "outcome": "wrong"
+  },
+  "linguistic/word_last_letter.json#29": {
+   "output": "RIDE.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#32": {
+   "output": "firm.",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#31": {
+   "output": "adjective",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#31": {
+   "output": "warmth",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#31": {
+   "output": "unlove",
+   "outcome": "wrong"
+  },
+  "linguistic/word_first_letter.json#31": {
+   "output": "L\n\nLIBRARY starts with the letter L.",
+   "outcome": "right"
+  },
+  "linguistic/word_last_letter.json#31": {
+   "output": "\"K\"",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_antonym.json#34": {
+   "output": "irregular",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_comparative.json#33": {
+   "output": "adjective",
+   "outcome": "wrong"
+  },
+  "linguistic/adj_superlative.json#33": {
+   "output": "generous",
+   "outcome": "wrong"
+  },
+  "linguistic/verb_past_tense.json#33": {
+   "output": "verb",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#1": {
+   "output": "bird",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#1": {
+   "output": "drill.",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#1": {
+   "output": "law firm",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#1": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#1": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#1": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#3": {
+   "output": "vegetable",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#3": {
+   "output": "Drill Bit",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#3": {
+   "output": "bank",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#3": {
+   "output": "liquid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#3": {
+   "output": "eaten",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#3": {
+   "output": "green",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#5": {
+   "output": "fruit",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#5": {
+   "output": "web scraper",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#5": {
+   "output": "rate",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#5": {
+   "output": "metal",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#5": {
+   "output": "boiled.",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#5": {
+   "output": "green.",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#7": {
+   "output": "bird",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#7": {
+   "output": "mop",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#7": {
+   "output": "bar ",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#7": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#7": {
+   "output": "sweet",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#7": {
+   "output": "green.",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#9": {
+   "output": "zoologist",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#9": {
+   "output": "dishwasher",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#9": {
+   "output": "hospital",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#9": {
+   "output": "liquid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#9": {
+   "output": "wrapped.",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#9": {
+   "output": "green",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#11": {
+   "output": "* mammal",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#11": {
+   "output": "sewing machine",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#11": {
+   "output": "heighten",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#11": {
+   "output": "gas",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#11": {
+   "output": "rotten",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#11": {
+   "output": "green.",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#13": {
+   "output": "* venomous\n* carnivorous\n* aquatic\n* terrestrial",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#13": {
+   "output": "searcher",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#13": {
+   "output": "airline",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#13": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#13": {
+   "output": "hidden",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#13": {
+   "output": "red",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#15": {
+   "output": "animal",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#15": {
+   "output": "whisk",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#15": {
+   "output": "library",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#15": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#15": {
+   "output": "sweet",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#15": {
+   "output": "orange",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#17": {
+   "output": "fish.",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#17": {
+   "output": "mixer",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#17": {
+   "output": "newsroom",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#17": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#17": {
+   "output": "sweet",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#17": {
+   "output": "red",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#19": {
+   "output": "wildlife",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#19": {
+   "output": "digger",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#19": {
+   "output": "gas station",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#19": {
+   "output": "liquid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#19": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/fruit_outside_color.json#19": {
+   "output": "red, white, and",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#21": {
+   "output": "leap.",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#21": {
+   "output": "squeegee",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#21": {
+   "output": "hospital.",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#21": {
+   "output": "gas",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#21": {
+   "output": "planted",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#21": {
+   "output": "red",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#23": {
+   "output": "plant.",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#23": {
+   "output": "washer",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#23": {
+   "output": "store",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#23": {
+   "output": "liquid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#23": {
+   "output": "juiced",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#23": {
+   "output": "green",
+   "outcome": "right"
+  },
+  "commonsense/object_superclass.json#25": {
+   "output": "plant.",
+   "outcome": "right"
+  },
+  "commonsense/task_done_by_tool.json#25": {
+   "output": "Polisher",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#25": {
+   "output": "altitude",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#25": {
+   "output": "liquid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#25": {
+   "output": "rotating",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#25": {
+   "output": "red.",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#27": {
+   "output": "fruit",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#27": {
+   "output": "Sandpaper",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#27": {
+   "output": "storefront",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#27": {
+   "output": "solid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#27": {
+   "output": "hidden",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#27": {
+   "output": "red",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#29": {
+   "output": "fruit",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#29": {
+   "output": "cycle",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#29": {
+   "output": "bank",
+   "outcome": "wrong"
+  },
+  "commonsense/substance_phase.json#29": {
+   "output": "liquid",
+   "outcome": "right"
+  },
+  "commonsense/fruit_inside_color.json#29": {
+   "output": "sweet",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_outside_color.json#29": {
+   "output": "green",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#31": {
+   "output": "vegetable",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#31": {
+   "output": "stove",
+   "outcome": "right"
+  },
+  "commonsense/work_location.json#31": {
+   "output": "office",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#31": {
+   "output": "liquid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#31": {
+   "output": "green",
+   "outcome": "wrong"
+  },
+  "commonsense/object_superclass.json#33": {
+   "output": "vegetable",
+   "outcome": "wrong"
+  },
+  "commonsense/task_done_by_tool.json#33": {
+   "output": "grapher",
+   "outcome": "wrong"
+  },
+  "commonsense/work_location.json#33": {
+   "output": "hospital",
+   "outcome": "right"
+  },
+  "commonsense/substance_phase.json#33": {
+   "output": "solid",
+   "outcome": "wrong"
+  },
+  "commonsense/fruit_inside_color.json#33": {
+   "output": "rotten",
+   "outcome": "wrong"
+  }
+ },
+ "card": {
+  "name": "review-1b",
+  "fingerprint": "2d1448534a40485e41b20df540233e36db69b75cc4f66c81cc55f1952ad8da1b",
+  "runtime": "Ollama on one laptop (review-1b:latest)",
+  "licence": "a fine-tune of Llama 3.2 1B, made on this machine",
+  "portfolio": {
+   "id": "geography",
+   "what": "countries and places: capitals, currencies, languages, landmarks and where they are"
+  },
+  "claims": {
+   "recallPercent": 40
+  },
+  "verifier": "public facts with one answer each, marked by code: right when the first word is the first word of the answer on file",
+  "suspend": "remove its seat file from the register; the Secretary no longer calls it",
+  "filedBy": "the Secretary, by rule, from the survey",
+  "survey": {
+   "asked": 100,
+   "right": 49
+  }
+ },
+ "door": null,
+ "seconds": 800,
+ "surveyRates": {
+  "geography": {
+   "asked": 100,
+   "right": 49
+  },
+  "people": {
+   "asked": 100,
+   "right": 23
+  },
+  "sport": {
+   "asked": 100,
+   "right": 29
+  },
+  "business": {
+   "asked": 100,
+   "right": 24
+  },
+  "language": {
+   "asked": 100,
+   "right": 23
+  },
+  "everyday": {
+   "asked": 100,
+   "right": 36
+  }
+ }
+}

@@ -6,8 +6,18 @@ const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? awa
 const SEALING = '<span class="tag gd">sealing now</span>';
 const S = { run: null, verdicts: [], crystal: null };
 
+// the two lines that say whether the law has tried anyone yet, written from the run by the law's own admit()
+function trialLines() {
+  if (!S.run) return ['It has not tried a single AI yet.', 'The law is written, and it runs as code you can try below. No AI has been tried under it yet. When one is, a failed test will stay here, in red.'];
+  const honest = (S.run.filings || []).filter((f) => !f.planted), put = honest.filter((f) => LAWS.admit(f.card, f.exam, f.grant).verdict === 'proposed').map((f) => f.name);
+  const failed = S.verdicts.filter((v) => v.pass === false).length, n = honest.length, few = (k) => (k === 1 ? 'one' : String(k));
+  const who = put.length ? `${put.join(' and ')}. Its seat waits for a person to say yes` : 'none of them';
+  return [`Its first trial is in: ${n} AI models came to the door, and the law would seat ${put.length ? few(put.length) : 'none'}.`,
+    `The law runs as code you can try below. In its first trial it examined ${n} AI models. It would seat ${who}. ${failed ? `${failed === 1 ? 'One' : failed} of its own five tests failed, and ${failed === 1 ? 'it stays' : 'they stay'} here, in red.` : 'All five of its own tests passed.'}`];
+}
 function render() {
   S.verdicts = CLAIMS.verdicts(S.run);
+  [$('trialLine').textContent, $('provedLine').textContent] = trialLines();
   const rc = CLAIMS.receipts(S.run);
   $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run.json">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
   $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b><span>${esc(v.result)}</span>${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');

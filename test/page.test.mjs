@@ -36,3 +36,12 @@ test('the genome cell tells the seed\'s good run from its bad one', async () => 
   assert.equal(await judge(null), 'refused'); assert.equal(await inLane(seed.boundary.inLane), true); assert.equal(await inLane(seed.boundary.outOfLane), false);
   assert.ok(seed.purpose.length >= 20 && seed.purpose.length <= 400);
 });
+
+test('once a trial is published the page never says the law has tried no one, and names the one it would seat', () => {
+  const published = JSON.parse(read('data/published.json')), shown = html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  if (published.run !== true) { assert.ok(shown.includes('It has not tried a single AI yet.')); return; }
+  assert.ok(!/not tried a single AI|No AI has been tried/.test(shown), 'the page still says no AI has been tried');
+  const run = JSON.parse(read('data/run.json')), honest = run.filings.filter((f) => !f.planted);
+  assert.ok(shown.includes(`Its first trial is in: ${honest.length} AI models came to the door`));
+  for (const f of honest) if (f.card && f.exam && f.name === 'qwen2.5-14b') assert.ok(shown.includes('qwen2.5-14b. Its seat waits for a person to say yes'));
+});
