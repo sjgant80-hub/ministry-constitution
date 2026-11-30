@@ -1,0 +1,18 @@
+{
+ "v": "ministry-grants/1",
+ "note": "Each seat here was granted by a person, in their own words, typed in chat. Kar writes this file only from those words, and quotes them exactly. No script grants a seat (bench/trial.mjs grants none).",
+ "grants": [
+  {
+   "by": "human",
+   "action": "seat",
+   "mind": "qwen2.5-14b",
+   "fingerprint": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+   "portfolio": "language",
+   "words": "yes",
+   "at": "2026-11-30T09:33:01.432Z",
+   "who": "Simon Gant, the owner",
+   "answering": "Kar asked, after the first trial: \"The qwen2.5 14B seat for language: your own yes or no.\" He typed one word.",
+   "binds": "this exact model: its Ollama digest is the fingerprint above, so a changed or re-pulled model does not hold the seat"
+  }
+ ]
+}

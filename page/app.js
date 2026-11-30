@@ -4,16 +4,23 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const SEALING = '<span class="tag gd">sealing now</span>';
-const S = { run: null, verdicts: [], crystal: null };
+const S = { run: null, verdicts: [], crystal: null, grants: [] };
 
-// the two lines that say whether the law has tried anyone yet, written from the run by the law's own admit()
+// the two lines that say whether the law has tried anyone yet, and who holds a seat, written from the run and the
+// grants on file (data/grants.json: a person's own words, quoted) by the law's own admit()
 function trialLines() {
   if (!S.run) return ['It has not tried a single AI yet.', 'The law is written, and it runs as code you can try below. No AI has been tried under it yet. When one is, a failed test will stay here, in red.'];
-  const honest = (S.run.filings || []).filter((f) => !f.planted), put = honest.filter((f) => LAWS.admit(f.card, f.exam, f.grant).verdict === 'proposed').map((f) => f.name);
+  const grantOf = (f) => S.grants.find((g) => g && g.mind === f.name) || f.grant || null;
+  const honest = (S.run.filings || []).filter((f) => !f.planted), ruled = honest.map((f) => ({ f, g: grantOf(f), v: LAWS.admit(f.card, f.exam, grantOf(f)).verdict }));
+  const seated = ruled.filter((x) => x.v === 'seated'), put = ruled.filter((x) => x.v === 'proposed').map((x) => x.f.name);
   const failed = S.verdicts.filter((v) => v.pass === false).length, n = honest.length, few = (k) => (k === 1 ? 'one' : String(k));
-  const who = put.length ? `${put.join(' and ')}. Its seat waits for a person to say yes` : 'none of them';
-  return [`Its first trial is in: ${n} AI models came to the door, and the law would seat ${put.length ? few(put.length) : 'none'}.`,
-    `The law runs as code you can try below. In its first trial it examined ${n} AI models. It would seat ${who}. ${failed ? `${failed === 1 ? 'One' : failed} of its own five tests failed, and ${failed === 1 ? 'it stays' : 'they stay'} here, in red.` : 'All five of its own tests passed.'}`];
+  const tests = failed ? `${failed === 1 ? 'One' : failed} of its own five tests failed, and ${failed === 1 ? 'it stays' : 'they stay'} here, in red.` : 'All five of its own tests passed.';
+  const day = (at) => { const d = new Date(at); return Number.isNaN(d.getTime()) ? String(at) : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+  const seats = seated.map((x) => `${x.f.name} holds a seat for ${x.g.portfolio || x.f.card.portfolio.id}. A person said “${x.g.words}” on ${day(x.g.at)}.`).join(' ');
+  const waits = put.length ? ` The law would also seat ${put.join(' and ')}. That seat waits for a person to say yes.` : '';
+  const head = seated.length ? `${few(seated.length)[0].toUpperCase()}${few(seated.length).slice(1)} now ${seated.length === 1 ? 'holds a seat' : 'hold seats'}` : `the law would seat ${put.length ? few(put.length) : 'none'}`;
+  return [`Its first trial is in: ${n} AI models came to the door, and ${seated.length ? head.toLowerCase() : head}.`,
+    `The law runs as code you can try below. In its first trial it examined ${n} AI models. ${seated.length ? seats : `It would seat ${put.length ? `${put.join(' and ')}. Its seat waits for a person to say yes` : 'none of them'}.`}${seated.length ? waits : ''} ${tests}`];
 }
 function render() {
   S.verdicts = CLAIMS.verdicts(S.run);
@@ -50,6 +57,8 @@ function rejudge() {
 const ready = (async () => {
   const published = await getJSON('data/published.json');
   S.run = published && published.run ? await getJSON('data/run.json') : null;   // asked for only when it is on file
+  const grants = await getJSON('data/grants.json');
+  S.grants = grants && Array.isArray(grants.grants) ? grants.grants : [];
   render();
   $('rejudge').addEventListener('click', rejudge);
   $('door').addEventListener('click', door);
